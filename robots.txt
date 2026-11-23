@@ -4,4 +4,4 @@ Disallow: /resources/
 Disallow: /privacy-policy/
 Disallow: /thank-you/
 
-Sitemap: https://www.fiveguysplumbingfarmingtonhills.com/sitemap.xml
+Sitemap: https://fiveguysplumbingfarmingtonhills.com/sitemap.xml
